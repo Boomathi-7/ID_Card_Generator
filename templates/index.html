@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ID Card Generator</title>
+        <link rel="stylesheet" href="/static/style.css">
+        
+    </head>
+    <body>
+        <div class = "container">
+            <h1>KGiSL Institute of Technology</h1></br>
+            <img src="/static/college_logo.png" width="300px" height="150px">
+            <h3>Enter your details</h3></br>
+            <form action = "/generate" method = "post" enctype = "multipart/form-data">
+
+                <input type="radio" name="step" id="step1" checked>
+                <input type="radio" name="step" id="step2">
+                <input type="radio" name="step" id="step3">
+                <input type="radio" name="step" id="step4">
+                <input type="radio" name="step" id="step5">
+                <input type="radio" name="step" id="step6">
+                <input type="radio" name="step" id="step7">
+                <input type="radio" name="step" id="step8">
+                <input type="radio" name="step" id="step9">
+                <input type="radio" name="step" id="step10">
+
+                <div class="form-step step1">
+                    <h2>Name</h2>
+                    <input type="text" name="name" placeholder="Enter your name" required>
+                    <label class="nav" for="step2">Next</label>
+                </div>
+
+                <div class="form-step step2">
+                    <h2>Roll Number</h2>
+                    <input type="text" name="rollno" placeholder="Enter your roll number" required>
+                    <div>
+                        <label class="nav" for="step1">Back</label>
+                        <label class="nav" for="step3">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step3">
+                    <h2>Department</h2>
+                    <select id = "dept" name = "department" required>
+                        <option value = "" disabled selected hidden>Select your department</option>
+                        <option value = "B.E.CSE">B.E.CSE</option>
+                        <option value = "B.Tech.AI&DS">B.Tech.AI&DS</option>
+                        <option value = "B.E.ECE">B.E.ECE</option>
+                        <option value = "B.Tech.IT">B.Tech.IT</option>
+                        <option value = "B.E.Mech">B.E.Mech</option>
+                        <option value = "B.Tech.CSBS">B.Tech.CSBS</option>
+                        <option value = "B.E.CSE(CYS)">B.E.CSE(CYS)</option>
+                        <option value = "B.E.CSE(AI&ML)">B.E.CSE(AI&ML)</option>
+                    </select>
+                    <div>
+                        <label class="nav" for="step2">Back</label>
+                        <label class="nav" for="step4">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step4">
+                    <h2>Valid Upto</h2>
+                    <input id="date" type="date" name="validupto" required>
+                    <div>
+                        <label class="nav" for="step3">Back</label>
+                        <label class="nav" for="step5">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step5">
+                    <h2>Address</h2>
+                    <input type="text" name="address" placeholder="Enter your address" required>
+                    <div>
+                        <label class="nav" for="step4">Back</label>
+                        <label class="nav" for="step6">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step6">
+                    <h2>Contact No</h2>
+                    <input type="text" name="contactno" placeholder="Enter your contact number" required>
+                    <div>
+                        <label class="nav" for="step5">Back</label>
+                        <label class="nav" for="step7">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step7">
+                    <h2>DOB</h2>
+                    <input id="date" type="date" name="dob" required>
+                    <div>
+                        <label class="nav" for="step6">Back</label>
+                        <label class="nav" for="step8">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step8">
+                    <h2>Blood Group</h2>
+                    <select id = "bloodgrp" name = "bloodgroup" required>
+                        <option value = "" disabled selected hidden>Select your blood group</option>
+                        <option value = "A+ve">A+ve</option>
+                        <option value = "A-ve">A-ve</option>
+                        <option value = "B+ve">B+ve</option>
+                        <option value = "B-ve">B-ve</option>
+                        <option value = "AB+ve">AB+ve</option>
+                        <option value = "AB-ve">AB-ve</option>
+                        <option value = "O+ve">O+ve</option>
+                        <option value = "O-ve">O-ve</option>
+                    </select>
+                    <div>
+                        <label class="nav" for="step7">Back</label>
+                        <label class="nav" for="step9">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step9">
+                    <h2>Student Photo</h2>
+                    <input id="photo" type="file" name="studentphoto" accept="image/*" required>
+                    <div>
+                        <label class="nav" for="step8">Back</label>
+                        <label class="nav" for="step10">Next</label>
+                    </div>
+                </div>
+
+                <div class="form-step step10">
+                    <h2>Student Signature</h2>
+                    <input id="sign" type="file" name="studentsignature" accept="image/*" required>
+                    <div>
+                        <label class="nav" for="step9">Back</label><input id="submit" type="submit" value="Generate ID Card">
+                    </div>
+                </div>                
+            </form>
+        </div>
+    </body>
+</html>
