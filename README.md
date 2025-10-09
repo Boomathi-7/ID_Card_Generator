@@ -12,7 +12,7 @@ A simple Python/Flask based project to generate ID cards (front and back) with c
 
 ## Demo / Screenshots  
 
-*(You can insert screenshots of the generated ID cards or web UI here.)*
+
 
 ## Getting Started
 
