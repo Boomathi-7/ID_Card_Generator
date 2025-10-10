@@ -9,8 +9,6 @@ from barcode.writer import ImageWriter
 import textwrap
 from datetime import datetime
 
-app = Flask(__name__)
-
 import os
 
 app = Flask(__name__)
