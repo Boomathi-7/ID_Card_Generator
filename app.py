@@ -11,6 +11,18 @@ from datetime import datetime
 
 app = Flask(__name__)
 
+import os
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Hello, Render!"
+
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
+
 FRONT_TEMPLATE_PATH = 'front_template.png'
 BACK_TEMPLATE_PATH = 'back_template.png'
 FONT_PATH = "arial.ttf"
