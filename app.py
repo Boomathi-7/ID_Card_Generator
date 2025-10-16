@@ -13,10 +13,6 @@ import os
 
 app = Flask(__name__)
 
-if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 10000))
-    app.run(host="0.0.0.0", port=port)
-
 FRONT_TEMPLATE_PATH = 'front_template.png'
 BACK_TEMPLATE_PATH = 'back_template.png'
 FONT_PATH = "arial.ttf"
@@ -204,5 +200,6 @@ def generate_id_card():
     except Exception as e:
         return f"An error occurred: {e}", 500
 
-if __name__ == '__main__':
-    app.run(debug = True)
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
